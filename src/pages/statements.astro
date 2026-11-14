@@ -2,16 +2,20 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { projects } from "../data/projects";
 import { url } from "../lib/url";
+import { word } from "../lib/num";
+
+const nWord = word(projects.length);
+const NWord = nWord.charAt(0).toUpperCase() + nWord.slice(1);
 ---
 
 <BaseLayout
   title="Problem statements"
-  description="All nine CH4114 standardised problem statements in one place."
+  description={`All ${nWord} CH4114 standardised problem statements in one place.`}
   active="statements"
 >
   <section class="hero wrap" style="padding-bottom:1rem">
     <span class="hero-annot" style="right:9%;top:7rem;transform:rotate(6deg)">verbatim ✎</span>
-    <h1 style="text-align:left">All nine<br /><em>problem statements</em></h1>
+    <h1 style="text-align:left">All {nWord}<br /><em>problem statements</em></h1>
     <p class="hero-sub" style="text-align:left;margin-left:0">
       Exactly as agreed in the research register — the proposed objective, the
       simulation system, the analysis plan and the advanced challenge for every

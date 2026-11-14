@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img">
+<path d="M74 104l88-44 84 42-88 44Z" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M74 104v76l84 42v-76Z" fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158 146v76l88-44v-76Z" fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#9DB7F0">
+<circle cx="74" cy="104" r="5"/>
+<circle cx="162" cy="60" r="5"/>
+<circle cx="246" cy="102" r="5"/>
+<circle cx="74" cy="180" r="5"/>
+<circle cx="158" cy="222" r="5"/>
+<circle cx="246" cy="178" r="5"/>
+</g>
+<circle cx="122" cy="152" r="8" fill="#E76051"/>
+<path d="M122 152l-16-10" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 142l-11 1 5 9" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="42" width="152" height="182" rx="6" fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 198h118" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 198V62" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M332 190c26-2 42-38 64-70s30-32 50-36" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M332 116c26-4 42-14 64-26s30-14 50-18" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 84c14-2 26-6 36-12" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M436 72l-9 3 4 8" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="332" cy="190" r="3.5" fill="#9DB7F0"/>
+<circle cx="332" cy="116" r="3.5" fill="#E76051"/>
+<text x="352" y="70" font-family="ui-monospace,monospace" font-size="11" fill="#FFFBF3">optical</text>
+<text x="326" y="216" font-family="ui-monospace,monospace" font-size="11" fill="#9DB7F0">ω(q)</text>
+<text x="30" y="30" font-family="ui-monospace,monospace" font-size="12" fill="#9DB7F0" letter-spacing="1.5">12 · LATTICE DYNAMICS</text>
+</svg>

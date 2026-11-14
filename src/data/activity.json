@@ -1,5 +1,111 @@
 {
-  "generatedAt": null,
-  "note": "Run `npm run sync:activity` (requires gh auth with access to the private org repos) to populate this file with commit activity from each project repository.",
-  "projects": {}
+  "generatedAt": "2026-11-14T17:25:13.721Z",
+  "windowDays": 182,
+  "projects": {
+    "25RS109-water-phase-separation": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "23MS211-gold-nanostructures": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "25MP014-solvation-free-energy": {
+      "count": 3,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 3
+      }
+    },
+    "23MS163-doped-crystals": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "23MS006-cof-mof-gas-adsorption": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "23MS029-hbond-dynamics-solvation": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "23MS070-solvation-solvent-comparison": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "23MS164-josephson-junction": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "25MP040-piezoelectric-crystals": {
+      "count": 2,
+      "last": "2026-09-24",
+      "daily": {
+        "2026-09-24": 2
+      }
+    },
+    "22MS167-ctab-micelle-formation": {
+      "count": 1,
+      "last": "2026-09-27",
+      "daily": {
+        "2026-09-27": 1
+      }
+    },
+    "23MS137-nma-electric-field": {
+      "count": 1,
+      "last": "2026-09-27",
+      "daily": {
+        "2026-09-27": 1
+      }
+    },
+    "23MS086-batio3-phonon-dispersion": {
+      "count": 1,
+      "last": "2026-11-14",
+      "daily": {
+        "2026-11-14": 1
+      }
+    },
+    "23MS079-organic-crystal-bending-optics": {
+      "count": 1,
+      "last": "2026-11-14",
+      "daily": {
+        "2026-11-14": 1
+      }
+    },
+    "23MS166-perovskite-nanoparticle-pressure": {
+      "count": 1,
+      "last": "2026-11-14",
+      "daily": {
+        "2026-11-14": 1
+      }
+    },
+    "23MS062-hcn-hnc-isomerisation-ice-reaxff": {
+      "count": 1,
+      "last": "2026-11-14",
+      "daily": {
+        "2026-11-14": 1
+      }
+    }
+  }
 }

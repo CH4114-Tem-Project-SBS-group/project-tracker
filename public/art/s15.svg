@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img">
+<g fill="#9DB7F0">
+<circle cx="72" cy="196" r="8"/>
+<circle cx="112" cy="176" r="8"/>
+<circle cx="152" cy="196" r="8"/>
+<circle cx="92" cy="222" r="8"/>
+<circle cx="132" cy="222" r="8"/>
+<circle cx="172" cy="222" r="8"/>
+<circle cx="112" cy="248" r="8"/>
+<circle cx="152" cy="248" r="8"/>
+<circle cx="192" cy="176" r="8"/>
+<circle cx="232" cy="196" r="8"/>
+<circle cx="212" cy="222" r="8"/>
+<circle cx="252" cy="222" r="8"/>
+<circle cx="192" cy="248" r="8"/>
+</g>
+<g fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 5">
+<path d="M72 196l40-20M112 176l40 20M92 222l40 0M152 196l-20 26M132 222l20 26M172 222l-20 26M192 176l40 20M212 222l40 0M252 222l-20 26"/>
+</g>
+<g fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M142 112h26M168 112h22"/>
+</g>
+<circle cx="134" cy="112" r="6" fill="#FFFBF3"/>
+<circle cx="198" cy="112" r="7" fill="#FFFBF3"/>
+<path d="M198 112v-14" fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198 98l-6 9M198 98l6 9" fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M226 78h34" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 78l-10-6M260 78l-10 6" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="66" font-family="ui-monospace,monospace" font-size="11" fill="#E76051">HNC</text>
+<text x="120" y="96" font-family="ui-monospace,monospace" font-size="11" fill="#FFFBF3">HCN</text>
+<rect x="306" y="42" width="152" height="182" rx="6" fill="none" stroke="#FFFBF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 198h118" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 198V62" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M332 178c14 0 18-16 28-16s12-72 26-72 14 88 28 88 14-32 28-32" fill="none" stroke="#E76051" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M332 178h110" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<path d="M386 90v-16M386 74l-6 10M386 74l6 10" fill="none" stroke="#9DB7F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398" y="80" font-family="ui-monospace,monospace" font-size="12" fill="#FFFBF3">ΔE‡</text>
+<text x="326" y="216" font-family="ui-monospace,monospace" font-size="11" fill="#9DB7F0">E(Q)</text>
+<text x="30" y="30" font-family="ui-monospace,monospace" font-size="12" fill="#9DB7F0" letter-spacing="1.5">15 · REACTIVE ISOMERISATION</text>
+</svg>

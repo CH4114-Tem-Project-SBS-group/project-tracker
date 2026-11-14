@@ -6,7 +6,7 @@
 
 ![Astro](https://img.shields.io/badge/Astro-7-FF5D01?style=flat-square&logo=astro&logoColor=white)
 ![Deploy](https://img.shields.io/badge/deploy-GitHub%20Pages-222?style=flat-square&logo=github)
-![Projects](https://img.shields.io/badge/projects-9-7c3aed?style=flat-square)
+![Projects](https://img.shields.io/badge/projects-15-7c3aed?style=flat-square)
 
 </div>
 
@@ -18,7 +18,7 @@ project's private repository, and follow commit activity.
 
 | Route | What it shows |
 | --- | --- |
-| `/` | Searchable, filterable grid of all nine projects |
+| `/` | Searchable, filterable grid of all fifteen projects |
 | `/projects/<slug>/` | Full project page: overview, objectives, analysis, software, challenge, problem statement |
 | `/statements/` | Every consolidated problem statement, with an index |
 | `/activity/` | Curated register changelog + per-project commit activity |
@@ -34,9 +34,27 @@ npm run preview  # preview the production build
 
 ## Editing project data
 
-All project content lives in [`src/data/projects.ts`](src/data/projects.ts). It is
-generated from the canonical register; update the register and regenerate rather than
-hand-editing where possible.
+The canonical register is [`src/data/register.json`](src/data/register.json) — one
+JSON object per project, holding the title, tagline, overview, objectives,
+analysis plan, simulation system, software, advanced challenge, consolidated
+problem statement and topics.
+
+[`src/data/projects.ts`](src/data/projects.ts) is the typed module the site
+imports. It is **generated** from the register, so edit the register and
+regenerate rather than hand-editing the TypeScript:
+
+```bash
+npm run build:register   # rewrites src/data/projects.ts from register.json
+```
+
+The generator validates every entry — required fields present, unique slugs and
+roll numbers, non-empty arrays, well-formed analysis rows — and refuses to
+write a malformed register.
+
+Each project also needs a schematic in [`public/art/`](public/art), named
+`s<N>.svg` where `<N>` is the project's **position** in the register (1-based).
+The artwork is referenced by index, so adding a project means adding the
+matching art file.
 
 ## Updating activity
 
@@ -61,5 +79,5 @@ which builds the site and publishes it to GitHub Pages:
 ## Access model
 
 - This tracker repository is **public** (maintained by the group maintainer).
-- The nine project repositories are **private** and **view-only** for members.
+- The fifteen project repositories are **private** and **view-only** for members.
 - Members can read and clone every project but cannot push to another member's repo.

@@ -4,8 +4,12 @@ import Slide from "../components/Slide.astro";
 import { projects, ORG, TRACKER_REPO } from "../data/projects";
 import { updates } from "../data/updates";
 import { url } from "../lib/url";
+import { word } from "../lib/num";
 
 const cats = [...new Set(projects.map((p) => p.domain.split("·")[0].trim()))];
+const n = projects.length;
+const nWord = word(n);
+const NWord = nWord.charAt(0).toUpperCase() + nWord.slice(1);
 const access = [
   {
     role: "Group members",
@@ -48,7 +52,7 @@ const access = [
 const faqs = [
   {
     q: "How do I get access to a project repository?",
-    a: `All nine repositories are private and visible to every member of the ${ORG} organisation. Ask the maintainer to invite your GitHub username as an organisation member — the org-wide default is read access, so you will immediately see everyone's work.`,
+    a: `All ${nWord} repositories are private and visible to every member of the ${ORG} organisation. Ask the maintainer to invite your GitHub username as an organisation member — the org-wide default is read access, so you will immediately see everyone's work.`,
   },
   {
     q: "I want a change in someone else's project. What do I do?",
@@ -78,14 +82,12 @@ const faqs = [
       not guesswork <span class="sym">↓</span>
     </span>
     <span class="hero-annot" style="left:11%;bottom:8.2rem;transform:rotate(-4deg);font-size:1.25rem">
-      ✎ nine projects, one register
+      ✎ {nWord} projects, one register
     </span>
 
     <h1>Research at<br />the speed of<br /><em>simulation</em></h1>
     <p class="hero-sub">
-      The consolidated project register for the CH4114 SBS group at IISER Kolkata.
-      Nine computational physics projects, nine private repositories, and every
-      problem statement in one place — open to read, closed to write.
+      {`The consolidated project register for the CH4114 SBS group at IISER Kolkata. ${NWord} computational physics projects, ${nWord} private repositories, and every problem statement in one place — open to read, closed to write.`}
     </p>
     <div class="hero-cta">
       <a class="btn btn-primary" href={url("statements/")}><span>Read the statements</span><i>→</i></a>
@@ -108,7 +110,7 @@ const faqs = [
           <span class="note">scroll →</span>
         </div>
         <p style="color:var(--body);margin:.75rem 0 0">
-          Nine projects, carried one at a time. Filter below, or jump straight to the
+          {NWord} projects, carried one at a time. Filter below, or jump straight to the
           <a href={url("statements/")}>full problem statements</a>.
         </p>
         <div class="toolbar" style="margin:1.1rem 0 0">
@@ -151,7 +153,7 @@ const faqs = [
           other's statements. Question the methodology. Propose the change in the
           issue tracker and let the owner land it.
         </p>
-        <p class="big">This is for you — nine of you.</p>
+        <p class="big">This is for you — {nWord} of you.</p>
       </div>
     </div>
   </section>
