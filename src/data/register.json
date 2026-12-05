@@ -176,9 +176,9 @@
       "LAMMPS",
       "Any other suitable molecular simulation package."
     ],
-    "challengeTitle": "Machine-Learning Potentials",
-    "challenge": "Train a machine-learning potential independently, or apply an existing ML potential package, and assess its ability to reproduce solvation thermodynamics. Compare ML-based free energies and solvent structure with conventional force-field results.",
-    "problemStatement": "Investigate the solvation free energy of a selected molecule using molecular simulation. Relate the free energy to molecular polarity, solute–solvent interactions and suitable structural order parameters. As an advanced challenge, train or employ machine-learning potentials and compare their performance against conventional force fields.",
+    "challengeTitle": "Preferential Solvation in Water/Ethanol Mixtures",
+    "challenge": "The eleven solvent compositions already simulated provide a direct way to test preferential solvation. For each mixture, compute the local ethanol mole fraction in the first solvation shell of the silica nanoparticle and compare it with the bulk composition. Use the Si–O and Si–ethanol RDFs to define the shell, distinguishing water oxygen from ethanol oxygen by molecule type. Report the enrichment or depletion, Δx_EtOH = x_EtOH(shell) − x_EtOH(bulk), and test whether the trend follows ideal mixing. Correlate the result with the RDFs and order parameters already extracted from the trajectories, and optionally estimate a Kirkwood–Buff integral as a consistency check. The aim is to determine whether the nanoparticle surface preferentially adsorbs water or ethanol, whether the effect is strong enough to matter, and whether it helps explain the solvent dependence of the solvation free energy.",
+    "problemStatement": "Investigate the solvation free energy of a selected molecule using molecular simulation. Relate the free energy to molecular polarity, solute–solvent interactions and suitable structural order parameters. As an advanced challenge, quantify preferential solvation of the silica nanoparticle in water/ethanol mixtures by comparing the local solvent composition in its first solvation shell with the bulk composition, and test whether the observed enrichment or depletion follows ideal mixing.",
     "topics": [
       "solvation-free-energy",
       "free-energy-calculations",
